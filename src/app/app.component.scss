@@ -1,0 +1,70 @@
+.container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .fade {
+        animation: fadeOut 1s ease 3s forwards;
+    }
+    @keyframes fadeOut {
+        to {
+            opacity: 0;
+        }
+    }
+
+}
+
+.right_bottom {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+.left_bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.loading-icon {
+    display: none;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .circle {
+    width: 20px;
+    height: 20px;
+    margin: 0 5px;
+    background-color: #007bff; /* Blue color, adjust as needed */
+    border-radius: 50%;
+    animation: scaleAnimation 1.5s infinite ease-in-out;
+  }
+  
+  @keyframes scaleAnimation {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.5);
+    }
+  }
+
+  #help {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding: 20px
+  }
+
+
+  #dynamicButton {
+    display: none;
+  }
+  #fakeLoadingBar {
+    position: absolute;
+    height: 60px;
+  }
